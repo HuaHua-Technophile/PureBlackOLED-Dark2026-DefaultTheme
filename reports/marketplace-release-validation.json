@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "verifiedAt": "2026-08-07T16:15:46.5383119+08:00",
+  "result": "pass",
+  "marketplace": {
+    "url": "https://marketplace.visualstudio.com/items?itemName=HuaHua-Technophile.pureblackoled-dark2026-defaulttheme",
+    "publisher": "HuaHua-Technophile",
+    "extensionName": "pureblackoled-dark2026-defaulttheme",
+    "displayName": "PureBlackOLED - Dark 2026 Default Theme",
+    "version": "1.0.0",
+    "availability": "Public"
+  },
+  "cleanInstall": {
+    "vscodeVersion": "1.132.0",
+    "extensionId": "huahua-technophile.pureblackoled-dark2026-defaulttheme",
+    "installedVersion": "1.0.0",
+    "result": "pass"
+  },
+  "contentComparison": {
+    "vsixSha256": "fd1b6d55554f4228ad0718f6892ff70c382ffbf7aeaf01626587605762c756f1",
+    "comparedPackagedFiles": 11,
+    "unexpectedDifferences": 0,
+    "installationMetadataAdded": "__metadata",
+    "result": "pass"
+  }
+}
