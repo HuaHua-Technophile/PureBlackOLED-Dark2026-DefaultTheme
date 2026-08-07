@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-08-07T07:25:37.556Z",
+  "result": "pass",
+  "vsix": "dist/pureblackoled-dark2026-defaulttheme-1.0.0.vsix",
+  "sha256": "fd1b6d55554f4228ad0718f6892ff70c382ffbf7aeaf01626587605762c756f1",
+  "fileCount": 14,
+  "compressedBytes": 16301,
+  "files": [
+    {
+      "path": "extension.vsixmanifest",
+      "uncompressedBytes": 3255,
+      "compressedBytes": 919
+    },
+    {
+      "path": "[Content_Types].xml",
+      "uncompressedBytes": 399,
+      "compressedBytes": 198
+    },
+    {
+      "path": "extension/THIRD_PARTY_NOTICES.md",
+      "uncompressedBytes": 838,
+      "compressedBytes": 460
+    },
+    {
+      "path": "extension/readme.md",
+      "uncompressedBytes": 4069,
+      "compressedBytes": 1821
+    },
+    {
+      "path": "extension/package.json",
+      "uncompressedBytes": 2393,
+      "compressedBytes": 872
+    },
+    {
+      "path": "extension/LICENSE.txt",
+      "uncompressedBytes": 1075,
+      "compressedBytes": 644
+    },
+    {
+      "path": "extension/changelog.md",
+      "uncompressedBytes": 666,
+      "compressedBytes": 420
+    },
+    {
+      "path": "extension/themes/pure-black-oled-dark-2026-color-theme.json",
+      "uncompressedBytes": 1584,
+      "compressedBytes": 387
+    },
+    {
+      "path": "extension/licenses/vscode-MIT.txt",
+      "uncompressedBytes": 1088,
+      "compressedBytes": 649
+    },
+    {
+      "path": "extension/assets/icon.png",
+      "uncompressedBytes": 863,
+      "compressedBytes": 284
+    },
+    {
+      "path": "extension/themes/upstream/dark_vs.json",
+      "uncompressedBytes": 8117,
+      "compressedBytes": 1697
+    },
+    {
+      "path": "extension/themes/upstream/dark_plus.json",
+      "uncompressedBytes": 4700,
+      "compressedBytes": 1127
+    },
+    {
+      "path": "extension/themes/upstream/dark_modern.json",
+      "uncompressedBytes": 5192,
+      "compressedBytes": 1166
+    },
+    {
+      "path": "extension/themes/upstream/2026-dark.json",
+      "uncompressedBytes": 19746,
+      "compressedBytes": 3543
+    }
+  ],
+  "errors": []
+}

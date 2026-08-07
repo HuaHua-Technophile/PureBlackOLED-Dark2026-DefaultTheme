@@ -1,0 +1,12 @@
+{
+  "theme": "Pure Black OLED - Dark 2026",
+  "background": "#000000",
+  "semanticHighlighting": true,
+  "preservedStates": [
+    "selection",
+    "hover",
+    "search",
+    "diff",
+    "diagnostics"
+  ]
+}

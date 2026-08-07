@@ -1,0 +1,171 @@
+{
+  "color": "#000000",
+  "policy": "Only static workbench and popup base surfaces are overridden. Interactive, selection, hover, search, diff, diagnostic, button, badge, and Git-state backgrounds remain upstream.",
+  "rules": [
+    {
+      "id": "activityBar.background",
+      "category": "navigation",
+      "rationale": "Activity bar base surface"
+    },
+    {
+      "id": "sideBar.background",
+      "category": "navigation",
+      "rationale": "Primary and auxiliary side bar base surface"
+    },
+    {
+      "id": "sideBarSectionHeader.background",
+      "category": "navigation",
+      "rationale": "Side bar section header base surface"
+    },
+    {
+      "id": "titleBar.activeBackground",
+      "category": "window",
+      "rationale": "Active title bar base surface"
+    },
+    {
+      "id": "titleBar.inactiveBackground",
+      "category": "window",
+      "rationale": "Inactive title bar base surface"
+    },
+    {
+      "id": "editor.background",
+      "category": "editor",
+      "rationale": "Editor canvas base surface"
+    },
+    {
+      "id": "editorGutter.background",
+      "category": "editor",
+      "rationale": "Editor gutter base surface"
+    },
+    {
+      "id": "editorStickyScroll.background",
+      "category": "editor",
+      "rationale": "Sticky scroll base surface; hover remains upstream"
+    },
+    {
+      "id": "panel.background",
+      "category": "panel",
+      "rationale": "Bottom panel base surface"
+    },
+    {
+      "id": "terminal.background",
+      "category": "panel",
+      "rationale": "Integrated terminal base surface"
+    },
+    {
+      "id": "statusBar.background",
+      "category": "window",
+      "rationale": "Status bar base surface"
+    },
+    {
+      "id": "statusBar.noFolderBackground",
+      "category": "window",
+      "rationale": "Status bar base surface when no folder is open"
+    },
+    {
+      "id": "editorGroupHeader.tabsBackground",
+      "category": "tabs",
+      "rationale": "Editor tab strip base surface"
+    },
+    {
+      "id": "tab.activeBackground",
+      "category": "tabs",
+      "rationale": "Active tab surface; active border and foreground remain upstream"
+    },
+    {
+      "id": "tab.inactiveBackground",
+      "category": "tabs",
+      "rationale": "Inactive tab surface; foreground remains upstream"
+    },
+    {
+      "id": "tab.unfocusedActiveBackground",
+      "category": "tabs",
+      "rationale": "Unfocused active tab surface; foreground remains upstream"
+    },
+    {
+      "id": "tab.unfocusedInactiveBackground",
+      "category": "tabs",
+      "rationale": "Unfocused inactive tab surface; foreground remains upstream"
+    },
+    {
+      "id": "breadcrumb.background",
+      "category": "tabs",
+      "rationale": "Breadcrumb strip base surface"
+    },
+    {
+      "id": "menu.background",
+      "category": "popup",
+      "rationale": "Menu base surface; menu selection remains upstream"
+    },
+    {
+      "id": "quickInput.background",
+      "category": "popup",
+      "rationale": "Command palette and quick input base surface"
+    },
+    {
+      "id": "quickInputTitle.background",
+      "category": "popup",
+      "rationale": "Quick input title base surface"
+    },
+    {
+      "id": "notifications.background",
+      "category": "popup",
+      "rationale": "Notification toast and center item base surface"
+    },
+    {
+      "id": "notificationCenterHeader.background",
+      "category": "popup",
+      "rationale": "Notification center header base surface"
+    },
+    {
+      "id": "editorWidget.background",
+      "category": "popup",
+      "rationale": "Editor widget base surface"
+    },
+    {
+      "id": "editorSuggestWidget.background",
+      "category": "popup",
+      "rationale": "Suggestion widget base surface; selection remains upstream"
+    },
+    {
+      "id": "editorHoverWidget.background",
+      "category": "popup",
+      "rationale": "Hover widget base surface; editor hover highlight remains upstream"
+    },
+    {
+      "id": "breadcrumbPicker.background",
+      "category": "popup",
+      "rationale": "Breadcrumb picker base surface"
+    },
+    {
+      "id": "peekViewEditor.background",
+      "category": "popup",
+      "rationale": "Peek editor base surface; matches and selections remain upstream"
+    },
+    {
+      "id": "peekViewResult.background",
+      "category": "popup",
+      "rationale": "Peek result list base surface; selections remain upstream"
+    },
+    {
+      "id": "peekViewTitle.background",
+      "category": "popup",
+      "rationale": "Peek view title base surface"
+    },
+    {
+      "id": "agents.background",
+      "category": "agent",
+      "rationale": "Agent editor base surface"
+    },
+    {
+      "id": "agentsPanel.background",
+      "category": "agent",
+      "rationale": "Agent panel base surface"
+    },
+    {
+      "id": "surface.background",
+      "category": "surface",
+      "rationale": "Dark 2026 generic static surface token"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "name": "pureblackoled-dark2026-defaulttheme",
+  "displayName": "PureBlackOLED - Dark 2026 Default Theme",
+  "description": "OLED pure-black workbench surfaces with the official Dark 2026 syntax and semantic highlighting preserved.",
+  "version": "1.0.0",
+  "packageManager": "pnpm@11.18.0",
+  "publisher": "HuaHua-Technophile",
+  "license": "MIT",
+  "author": {
+    "name": "HuaHua-Technophile",
+    "url": "https://github.com/HuaHua-Technophile"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/HuaHua-Technophile/PureBlackOLED-Dark2026-DefaultTheme.git"
+  },
+  "homepage": "https://github.com/HuaHua-Technophile/PureBlackOLED-Dark2026-DefaultTheme#readme",
+  "bugs": {
+    "url": "https://github.com/HuaHua-Technophile/PureBlackOLED-Dark2026-DefaultTheme/issues"
+  },
+  "engines": {
+    "vscode": "^1.130.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark theme",
+    "oled",
+    "pure black",
+    "black",
+    "dark 2026",
+    "amoled",
+    "syntax highlighting",
+    "semantic highlighting"
+  ],
+  "icon": "assets/icon.png",
+  "galleryBanner": {
+    "color": "#000000",
+    "theme": "dark"
+  },
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": true
+    },
+    "virtualWorkspaces": true
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Pure Black OLED - Dark 2026",
+        "uiTheme": "vs-dark",
+        "path": "./themes/pure-black-oled-dark-2026-color-theme.json"
+      }
+    ]
+  },
+  "scripts": {
+    "build:icon": "node scripts/generate-icon.mjs",
+    "sync:check": "node scripts/sync-upstream.mjs --check",
+    "sync:update": "node scripts/sync-upstream.mjs --write",
+    "validate:json": "node scripts/validate-json.mjs",
+    "audit": "node scripts/audit-theme.mjs --write",
+    "validate:package": "node scripts/validate-package.mjs",
+    "validate": "pnpm run validate:json && pnpm run audit && pnpm run validate:package",
+    "validate:visual": "node scripts/visual-audit.mjs --port 9336",
+    "prepare:vsix": "node scripts/prepare-dist.mjs",
+    "vsix": "pnpm run build:icon && pnpm run validate && pnpm run prepare:vsix && pnpm dlx @vscode/vsce@3.9.2 package --no-dependencies --out dist/pureblackoled-dark2026-defaulttheme-1.0.0.vsix"
+  },
+  "devDependencies": {
+    "adm-zip": "^0.5.16",
+    "jsonc-parser": "^3.3.1",
+    "playwright-core": "^1.62.1",
+    "pngjs": "^7.0.0"
+  }
+}

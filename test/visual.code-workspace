@@ -1,0 +1,16 @@
+{
+  "folders": [
+    {
+      "name": "PureBlackOLED visual fixtures",
+      "path": ".."
+    }
+  ],
+  "settings": {
+    "workbench.colorTheme": "Pure Black OLED - Dark 2026",
+    "workbench.startupEditor": "none",
+    "editor.semanticHighlighting.enabled": true,
+    "editor.minimap.enabled": true,
+    "breadcrumbs.enabled": true,
+    "terminal.integrated.tabs.enabled": true
+  }
+}

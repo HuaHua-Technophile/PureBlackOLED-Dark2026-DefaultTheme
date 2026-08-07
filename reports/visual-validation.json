@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-08-07T07:23:59.982Z",
+  "result": "pass",
+  "runtime": {
+    "vscodeVersion": "1.132.0",
+    "vscodeCommit": "df53daabb18cd157bdb08c7f01c34df936cf12f4",
+    "endpoint": "http://127.0.0.1:9337",
+    "pageTitle": "diff-before.json ↔ diff-after.json - visual (Workspace) - Visual Studio Code [Administrator]",
+    "pageProtocol": "vscode-file:",
+    "viewport": {
+      "width": 1440,
+      "height": 901
+    }
+  },
+  "themeVariables": {
+    "--vscode-activityBar-background": "#000000",
+    "--vscode-sideBar-background": "#000000",
+    "--vscode-titleBar-activeBackground": "#000000",
+    "--vscode-editor-background": "#000000",
+    "--vscode-editorGutter-background": "#000000",
+    "--vscode-panel-background": "#000000",
+    "--vscode-terminal-background": "#000000",
+    "--vscode-statusBar-background": "#000000",
+    "--vscode-editorGroupHeader-tabsBackground": "#000000",
+    "--vscode-tab-activeBackground": "#000000",
+    "--vscode-menu-background": "#000000",
+    "--vscode-quickInput-background": "#000000",
+    "--vscode-notifications-background": "#000000",
+    "--vscode-editorWidget-background": "#000000",
+    "--vscode-editorSuggestWidget-background": "#000000",
+    "--vscode-editorHoverWidget-background": "#000000"
+  },
+  "languageChecks": [
+    {
+      "fileName": "sample.js",
+      "activeTab": "sample.js",
+      "renderedTokenCount": 109,
+      "distinctTokenColors": [
+        "rgb(121, 192, 255)",
+        "rgb(156, 220, 254)",
+        "rgb(165, 214, 255)",
+        "rgb(181, 206, 168)",
+        "rgb(187, 190, 191)",
+        "rgb(197, 134, 192)",
+        "rgb(201, 209, 217)",
+        "rgb(210, 168, 255)",
+        "rgb(212, 212, 212)",
+        "rgb(218, 112, 214)",
+        "rgb(23, 159, 255)",
+        "rgb(255, 123, 114)",
+        "rgb(255, 166, 87)",
+        "rgb(255, 215, 0)",
+        "rgb(78, 201, 176)",
+        "rgb(86, 156, 214)"
+      ],
+      "sampleTokens": [
+        {
+          "text": "class ThemeAudit {",
+          "color": "rgb(187, 190, 191)"
+        },
+        {
+          "text": "class",
+          "color": "rgb(255, 123, 114)"
+        },
+        {
+          "text": "ThemeAudit",
+          "color": "rgb(78, 201, 176)"
+        },
+        {
+          "text": "{",
+          "color": "rgb(255, 215, 0)"
+        },
+        {
+          "text": "constructor(expectedBackground = \" #000000\") {",
+          "color": "rgb(187, 190, 191)"
+        },
+        {
+          "text": "constructor",
+          "color": "rgb(255, 123, 114)"
+        },
+        {
+          "text": "(",
+          "color": "rgb(218, 112, 214)"
+        },
+        {
+          "text": "expectedBackground",
+          "color": "rgb(255, 166, 87)"
+        },
+        {
+          "text": "=",
+          "color": "rgb(212, 212, 212)"
+        },
+        {
+          "text": "\"",
+          "color": "rgb(165, 214, 255)"
+        },
+        {
+          "text": "#000000\"",
+          "color": "rgb(165, 214, 255)"
+        },
+        {
+          "text": ")",
+          "color": "rgb(218, 112, 214)"
+        }
+      ]
+    },
+    {
+      "fileName": "sample.ts",
+      "activeTab": "sample.ts",
+      "renderedTokenCount": 84,
+      "distinctTokenColors": [
+        "rgb(156, 220, 254)",
+        "rgb(165, 214, 255)",
+        "rgb(187, 190, 191)",
+        "rgb(197, 134, 192)",
+        "rgb(201, 209, 217)",
+        "rgb(210, 168, 255)",
+        "rgb(212, 212, 212)",
+        "rgb(218, 112, 214)",
+        "rgb(23, 159, 255)",
+        "rgb(255, 123, 114)",
+        "rgb(255, 166, 87)",
+        "rgb(255, 215, 0)",
+        "rgb(78, 201, 176)",
+        "rgb(86, 156, 214)"
+      ],
+      "sampleTokens": [
+        {
+          "text": "type Surface = \"editor\" | \"sidebar\" | \"panel\" | \"terminal\";",
+          "color": "rgb(187, 190, 191)"
+        },
+        {
+          "text": "type",
+          "color": "rgb(255, 123, 114)"
+        },
+        {
+          "text": "Surface",
+          "color": "rgb(78, 201, 176)"
+        },
+        {
+          "text": "=",
+          "color": "rgb(212, 212, 212)"
+        },
+        {
+          "text": "\"editor\"",
+          "color": "rgb(165, 214, 255)"
+        },
+        {
+          "text": "|",
+          "color": "rgb(212, 212, 212)"
+        },
+        {
+          "text": "\"sidebar\"",
+          "color": "rgb(165, 214, 255)"
+        },
+        {
+          "text": "|",
+          "color": "rgb(212, 212, 212)"
+        },
+        {
+          "text": "\"panel\"",
+          "color": "rgb(165, 214, 255)"
+        },
+        {
+          "text": "|",
+          "color": "rgb(212, 212, 212)"
+        },
+        {
+          "text": "\"terminal\"",
+          "color": "rgb(165, 214, 255)"
+        },
+        {
+          "text": ";",
+          "color": "rgb(187, 190, 191)"
+        }
+      ]
+    },
+    {
+      "fileName": "sample.py",
+      "activeTab": "sample.py",
+      "renderedTokenCount": 86,
+      "distinctTokenColors": [
+        "rgb(121, 192, 255)",
+        "rgb(165, 214, 255)",
+        "rgb(187, 190, 191)",
+        "rgb(197, 134, 192)",
+        "rgb(201, 209, 217)",
+        "rgb(210, 168, 255)",
+        "rgb(212, 212, 212)",
+        "rgb(218, 112, 214)",
+        "rgb(220, 220, 170)",
+        "rgb(255, 123, 114)",
+        "rgb(255, 166, 87)",
+        "rgb(255, 215, 0)",
+        "rgb(78, 201, 176)",
+        "rgb(86, 156, 214)"
+      ],
+      "sampleTokens": [
+        {
+          "text": "from dataclasses import dataclass",
+          "color": "rgb(187, 190, 191)"
+        },
+        {
+          "text": "from",
+          "color": "rgb(197, 134, 192)"
+        },
+        {
+          "text": "dataclasses",
+          "color": "rgb(187, 190, 191)"
+        },
+        {
+          "text": "import",
+          "color": "rgb(197, 134, 192)"
+        },
+        {
+          "text": "dataclass",
+          "color": "rgb(187, 190, 191)"
+        },
+        {
+          "text": "from typing import Final",
+          "color": "rgb(187, 190, 191)"
+        },
+        {
+          "text": "from",
+          "color": "rgb(197, 134, 192)"
+        },
+        {
+          "text": "typing",
+          "color": "rgb(187, 190, 191)"
+        },
+        {
+          "text": "import",
+          "color": "rgb(197, 134, 192)"
+        },
+        {
+          "text": "Final",
+          "color": "rgb(187, 190, 191)"
+        },
+        {
+          "text": "PURE_BLACK: Final[str] = \"#000000\"",
+          "color": "rgb(187, 190, 191)"
+        },
+        {
+          "text": "PURE_BLACK",
+          "color": "rgb(121, 192, 255)"
+        }
+      ]
+    },
+    {
+      "fileName": "sample.html",
+      "activeTab": "sample.html",
+      "renderedTokenCount": 110,
+      "distinctTokenColors": [
+        "rgb(126, 231, 135)",
+        "rgb(128, 128, 128)",
+        "rgb(156, 220, 254)",
+        "rgb(165, 214, 255)",
+        "rgb(187, 190, 191)"
+      ],
+      "sampleTokens": [
+        {
+          "text": "<!doctype html>",
+          "color": "rgb(187, 190, 191)"
+        },
+        {
+          "text": "<!",
+          "color": "rgb(128, 128, 128)"
+        },
+        {
+          "text": "doctype",
+          "color": "rgb(126, 231, 135)"
+        },
+        {
+          "text": "html",
+          "color": "rgb(156, 220, 254)"
+        },
+        {
+          "text": ">",
+          "color": "rgb(128, 128, 128)"
+        },
+        {
+          "text": "<html lang=\"en\">",
+          "color": "rgb(187, 190, 191)"
+        },
+        {
+          "text": "<",
+          "color": "rgb(128, 128, 128)"
+        },
+        {
+          "text": "html",
+          "color": "rgb(126, 231, 135)"
+        },
+        {
+          "text": "lang",
+          "color": "rgb(156, 220, 254)"
+        },
+        {
+          "text": "=",
+          "color": "rgb(187, 190, 191)"
+        },
+        {
+          "text": "\"en\"",
+          "color": "rgb(165, 214, 255)"
+        },
+        {
+          "text": ">",
+          "color": "rgb(128, 128, 128)"
+        }
+      ]
+    },
+    {
+      "fileName": "sample.css",
+      "activeTab": "sample.css",
+      "renderedTokenCount": 98,
+      "distinctTokenColors": [
+        "rgb(156, 220, 254)",
+        "rgb(181, 206, 168)",
+        "rgb(187, 190, 191)",
+        "rgb(206, 145, 120)",
+        "rgb(215, 186, 125)",
+        "rgb(218, 112, 214)",
+        "rgb(220, 220, 170)",
+        "rgb(23, 159, 255)",
+        "rgb(255, 215, 0)"
+      ],
+      "sampleTokens": [
+        {
+          "text": ":root {",
+          "color": "rgb(187, 190, 191)"
+        },
+        {
+          "text": ":root",
+          "color": "rgb(215, 186, 125)"
+        },
+        {
+          "text": "{",
+          "color": "rgb(255, 215, 0)"
+        },
+        {
+          "text": "color-scheme: dark;",
+          "color": "rgb(187, 190, 191)"
+        },
+        {
+          "text": "color-scheme",
+          "color": "rgb(156, 220, 254)"
+        },
+        {
+          "text": ":",
+          "color": "rgb(187, 190, 191)"
+        },
+        {
+          "text": "dark",
+          "color": "rgb(206, 145, 120)"
+        },
+        {
+          "text": ";",
+          "color": "rgb(187, 190, 191)"
+        },
+        {
+          "text": "--surface:  #000000;",
+          "color": "rgb(187, 190, 191)"
+        },
+        {
+          "text": "--surface",
+          "color": "rgb(156, 220, 254)"
+        },
+        {
+          "text": ":",
+          "color": "rgb(187, 190, 191)"
+        },
+        {
+          "text": "#000000",
+          "color": "rgb(206, 145, 120)"
+        }
+      ]
+    },
+    {
+      "fileName": "sample.json",
+      "activeTab": "sample.json",
+      "renderedTokenCount": 39,
+      "distinctTokenColors": [
+        "rgb(126, 231, 135)",
+        "rgb(165, 214, 255)",
+        "rgb(187, 190, 191)",
+        "rgb(218, 112, 214)",
+        "rgb(255, 215, 0)",
+        "rgb(86, 156, 214)"
+      ],
+      "sampleTokens": [
+        {
+          "text": "{",
+          "color": "rgb(187, 190, 191)"
+        },
+        {
+          "text": "{",
+          "color": "rgb(255, 215, 0)"
+        },
+        {
+          "text": "\"theme\": \"Pure Black OLED - Dark 2026\",",
+          "color": "rgb(187, 190, 191)"
+        },
+        {
+          "text": "\"theme\"",
+          "color": "rgb(126, 231, 135)"
+        },
+        {
+          "text": ":",
+          "color": "rgb(187, 190, 191)"
+        },
+        {
+          "text": "\"Pure Black OLED - Dark 2026\"",
+          "color": "rgb(165, 214, 255)"
+        },
+        {
+          "text": ",",
+          "color": "rgb(187, 190, 191)"
+        },
+        {
+          "text": "\"background\": \"#000000\",",
+          "color": "rgb(187, 190, 191)"
+        },
+        {
+          "text": "\"background\"",
+          "color": "rgb(126, 231, 135)"
+        },
+        {
+          "text": ":",
+          "color": "rgb(187, 190, 191)"
+        },
+        {
+          "text": "\"#000000\"",
+          "color": "rgb(165, 214, 255)"
+        },
+        {
+          "text": ",",
+          "color": "rgb(187, 190, 191)"
+        }
+      ]
+    },
+    {
+      "fileName": "sample.md",
+      "activeTab": "sample.md",
+      "renderedTokenCount": 44,
+      "distinctTokenColors": [
+        "rgb(106, 153, 85)",
+        "rgb(121, 192, 255)",
+        "rgb(126, 231, 135)",
+        "rgb(165, 214, 255)",
+        "rgb(187, 190, 191)",
+        "rgb(201, 209, 217)",
+        "rgb(212, 212, 212)",
+        "rgb(255, 123, 114)",
+        "rgb(255, 166, 87)",
+        "rgb(78, 201, 176)",
+        "rgb(86, 156, 214)"
+      ],
+      "sampleTokens": [
+        {
+          "text": "# Dark 2026 syntax fixture",
+          "color": "rgb(187, 190, 191)"
+        },
+        {
+          "text": "# Dark 2026 syntax fixture",
+          "color": "rgb(121, 192, 255)"
+        },
+        {
+          "text": "Static surfaces use `#000000`, while syntax and semantic colors remain",
+          "color": "rgb(187, 190, 191)"
+        },
+        {
+          "text": "Static surfaces use",
+          "color": "rgb(187, 190, 191)"
+        },
+        {
+          "text": "`#000000`",
+          "color": "rgb(121, 192, 255)"
+        },
+        {
+          "text": ", while syntax and semantic colors remain",
+          "color": "rgb(187, 190, 191)"
+        },
+        {
+          "text": "official.",
+          "color": "rgb(187, 190, 191)"
+        },
+        {
+          "text": "official.",
+          "color": "rgb(187, 190, 191)"
+        },
+        {
+          "text": "> Selection, hover, search, Diff, and diagnostic backgrounds are preserved.",
+          "color": "rgb(187, 190, 191)"
+        },
+        {
+          "text": ">",
+          "color": "rgb(106, 153, 85)"
+        },
+        {
+          "text": "Selection, hover, search, Diff, and diagnostic ba",
+          "color": "rgb(126, 231, 135)"
+        },
+        {
+          "text": "ckgrounds are preserved.",
+          "color": "rgb(126, 231, 135)"
+        }
+      ]
+    }
+  ],
+  "surfaces": {
+    "titleBar": {
+      "selector": ".part.titlebar",
+      "visible": true,
+      "background": "rgb(0, 0, 0)",
+      "box": {
+        "x": 0,
+        "y": 0,
+        "width": 1440.0001220703125,
+        "height": 35
+      },
+      "dominantScreenshotColor": {
+        "color": "#000000",
+        "ratio": 0.6017078681552366,
+        "samples": 30096
+      }
+    },
+    "activityBar": {
+      "selector": ".part.activitybar",
+      "visible": true,
+      "background": "rgb(0, 0, 0)",
+      "box": {
+        "x": 0,
+        "y": 35,
+        "width": 48.000003814697266,
+        "height": 844.0000610351562
+      },
+      "dominantScreenshotColor": {
+        "color": "#000000",
+        "ratio": 0.9531724347298117,
+        "samples": 26352
+      }
+    },
+    "sideBar": {
+      "selector": ".part.sidebar",
+      "visible": true,
+      "background": "rgb(0, 0, 0)",
+      "box": {
+        "x": 48.000003814697266,
+        "y": 35,
+        "width": 300.00002670288086,
+        "height": 844.0000610351562
+      },
+      "dominantScreenshotColor": {
+        "color": "#000000",
+        "ratio": 0.9183903261612022,
+        "samples": 187392
+      }
+    },
+    "editor": {
+      "selector": ".editor-instance",
+      "visible": true,
+      "background": "rgba(0, 0, 0, 0)",
+      "box": {
+        "x": 348.0000305175781,
+        "y": 92.00000762939453,
+        "width": 791.9999694824219,
+        "height": 486.99999237060547
+      },
+      "dominantScreenshotColor": {
+        "color": "#000000",
+        "ratio": 0.9485145078439539,
+        "samples": 288120
+      }
+    },
+    "panel": {
+      "selector": ".part.panel",
+      "visible": true,
+      "background": "rgb(0, 0, 0)",
+      "box": {
+        "x": 348.0000305175781,
+        "y": 579,
+        "width": 791.9999694824219,
+        "height": 300.00006103515625
+      },
+      "dominantScreenshotColor": {
+        "color": "#000000",
+        "ratio": 0.9874100309766763,
+        "samples": 175616
+      }
+    },
+    "statusBar": {
+      "selector": ".part.statusbar",
+      "visible": true,
+      "background": "rgb(0, 0, 0)",
+      "box": {
+        "x": 0,
+        "y": 879.0000610351562,
+        "width": 1440.0001220703125,
+        "height": 22
+      },
+      "dominantScreenshotColor": {
+        "color": "#000000",
+        "ratio": 0.9169427064163906,
+        "samples": 16302
+      }
+    }
+  },
+  "quickInput": {
+    "widget": {
+      "selector": ".quick-input-widget",
+      "visible": true,
+      "background": "rgb(0, 0, 0)",
+      "box": {
+        "x": 420.0000305175781,
+        "y": 6.000000476837158,
+        "width": 601.1428527832031,
+        "height": 223.0000147819519
+      }
+    },
+    "focusedRow": {
+      "selector": ".quick-input-list .monaco-list-row.focused",
+      "visible": true,
+      "background": "rgb(41, 122, 160)",
+      "box": {
+        "x": 426.5714416503906,
+        "y": 45.42857360839844,
+        "width": 588.0000305175781,
+        "height": 22
+      }
+    }
+  },
+  "menu": {
+    "opened": true,
+    "menu": {
+      "selector": ".monaco-menu",
+      "visible": true,
+      "background": "rgba(0, 0, 0, 0)",
+      "box": {
+        "x": 35,
+        "y": 28.21428680419922,
+        "width": 295.83038330078125,
+        "height": 611.1428909301758
+      }
+    }
+  },
+  "notifications": {
+    "opened": true,
+    "toast": {
+      "selector": ".notification-toast",
+      "visible": true,
+      "background": "rgb(0, 0, 0)",
+      "box": {
+        "x": 981.857177734375,
+        "y": 764.857177734375,
+        "width": 451.1429443359375,
+        "height": 107.14288330078125
+      }
+    }
+  },
+  "diff": {
+    "opened": true,
+    "insertedLineBackground": "rgba(52, 125, 57, 0.15)",
+    "removedLineBackground": "rgba(201, 60, 55, 0.15)"
+  },
+  "screenshots": [
+    "reports/screenshots/workbench.png",
+    "reports/screenshots/quick-input.png",
+    "reports/screenshots/menu.png",
+    "reports/screenshots/notifications.png",
+    "reports/screenshots/diff.png"
+  ],
+  "failures": []
+}

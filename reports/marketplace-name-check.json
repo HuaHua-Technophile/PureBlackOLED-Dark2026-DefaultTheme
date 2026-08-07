@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-08-07T13:49:08.5421353+08:00",
+  "galleryApi": "https://marketplace.visualstudio.com/_apis/public/gallery/extensionquery",
+  "extensionName": {
+    "value": "pureblackoled-dark2026-defaulttheme",
+    "exactVisibleConflicts": 0
+  },
+  "displayName": {
+    "value": "PureBlackOLED - Dark 2026 Default Theme",
+    "exactVisibleConflicts": 0
+  },
+  "authoritativeCheck": "The first Marketplace upload remains authoritative because deleted or hidden names may stay reserved."
+}

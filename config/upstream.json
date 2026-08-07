@@ -1,0 +1,46 @@
+{
+  "researchedAt": "2026-08-07",
+  "vscodeVersion": "1.132.0",
+  "commit": "df53daabb18cd157bdb08c7f01c34df936cf12f4",
+  "repository": "https://github.com/microsoft/vscode",
+  "extension": {
+    "publisher": "vscode",
+    "name": "theme-defaults",
+    "version": "10.0.0"
+  },
+  "theme": {
+    "label": "Dark 2026",
+    "id": "Dark 2026",
+    "internalName": "2026 Dark",
+    "uiTheme": "vs-dark",
+    "entrySourcePath": "extensions/theme-defaults/themes/2026-dark.json",
+    "entryLocalPath": "themes/upstream/2026-dark.json"
+  },
+  "files": [
+    {
+      "sourcePath": "extensions/theme-defaults/themes/2026-dark.json",
+      "localPath": "themes/upstream/2026-dark.json",
+      "sha256": "9e6c0360f08bba15516626ed7938e114689cba598fd4b319c12e061740a5e764"
+    },
+    {
+      "sourcePath": "extensions/theme-defaults/themes/dark_modern.json",
+      "localPath": "themes/upstream/dark_modern.json",
+      "sha256": "7b0c9192ddb9c2208c24ceb118673645abbc87e8afabfb56c1ddff159ce73265"
+    },
+    {
+      "sourcePath": "extensions/theme-defaults/themes/dark_plus.json",
+      "localPath": "themes/upstream/dark_plus.json",
+      "sha256": "409f33088a5cfd6589384900ef80627787c568d367c25b12f31bc7940936e573"
+    },
+    {
+      "sourcePath": "extensions/theme-defaults/themes/dark_vs.json",
+      "localPath": "themes/upstream/dark_vs.json",
+      "sha256": "6ba2d945ed12a3c2ced075e4b04cde40931fbed9908c196b10fd732da7e31bc6"
+    },
+    {
+      "sourcePath": "LICENSE.txt",
+      "localPath": "licenses/vscode-MIT.txt",
+      "sha256": "9480271317925265e806a9a196aaa33410a962fa9d4d1e248a4a5187bc8c9df9"
+    }
+  ]
+}

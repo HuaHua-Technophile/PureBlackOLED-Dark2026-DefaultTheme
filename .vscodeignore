@@ -1,0 +1,16 @@
+.git/**
+.gitattributes
+.github/**
+.vscode/**
+config/**
+dist/**
+docs/**
+node_modules/**
+reports/**
+scripts/**
+test/**
+.gitignore
+MAINTENANCE.md
+pnpm-lock.yaml
+*.vsix
+*.log
