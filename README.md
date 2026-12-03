@@ -1,12 +1,16 @@
+# PureBlackOLED for VS Code
+
 <p align="center">
   <a href="https://huahua-technophile.github.io/PureBlackOLED-Dark2026-DefaultTheme/"><img src="docs/showcase/banner.jpg" alt="PureBlackOLED, a pure-black workbench theme based on VS Code Dark 2026" width="1200"></a>
 </p>
 
-# PureBlackOLED for VS Code
-
 A Dark 2026 color theme for Visual Studio Code. It sets 33 workbench backgrounds to pure black (`#000000`) and keeps Dark 2026’s syntax colors and highlights for selections, search matches, and diffs.
 
-[Marketplace](https://marketplace.visualstudio.com/items?itemName=HuaHua-Technophile.pureblackoled-dark2026-defaulttheme) · [Project site](https://huahua-technophile.github.io/PureBlackOLED-Dark2026-DefaultTheme/) · [Download VSIX 1.0.0](https://github.com/HuaHua-Technophile/PureBlackOLED-Dark2026-DefaultTheme/releases/download/v1.0.0/pureblackoled-dark2026-defaulttheme-1.0.0.vsix)
+[🖼️ Workbench preview](#see-the-theme-in-use) · [🎨 Compare both themes](#try-both-themes-in-the-same-window)
+
+[⬇️ VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=HuaHua-Technophile.pureblackoled-dark2026-defaulttheme) · [VSIX 1.0.0](https://github.com/HuaHua-Technophile/PureBlackOLED-Dark2026-DefaultTheme/releases/download/v1.0.0/pureblackoled-dark2026-defaulttheme-1.0.0.vsix) · [Project site](https://huahua-technophile.github.io/PureBlackOLED-Dark2026-DefaultTheme/)
+
+**See the difference with one file open.** The screenshots below show a real VS Code test workspace. The editor, Explorer, and terminal are the darkest surfaces. Open the diff and Quick Input previews to see where red, green, and blue highlights still show through.
 
 ## See the theme in use
 
