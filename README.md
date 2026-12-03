@@ -27,6 +27,18 @@ Quick input keeps the selection highlight so it is still easy to see which resul
 
 </details>
 
+## Try both themes in the same window
+
+1. Open [the visual test workspace](test/visual.code-workspace) and a language fixture. Switch between Dark 2026 and PureBlackOLED in **Preferences: Color Theme**, keeping the same file and window layout. Focus on the editor canvas, Explorer, and terminal first.
+2. Select a few symbols, then search for one of them. The syntax and the selection and match highlights should still be distinguishable against the black canvas.
+3. Open the Git diff fixture shown above, then use Quick Open. Check that additions, removals, and the selected result are still visible.
+
+| If you are trying to check | Open |
+| --- | --- |
+| The active theme or a workspace-level override | **Preferences: Color Theme** and workbench.colorCustomizations in settings |
+| Exactly which backgrounds change | [Background allowlist](config/background-overrides.json) |
+| The upstream Dark 2026 version used to build this extension | [Pinned baseline](config/upstream.json) |
+
 ## What changes
 
 | Area | Set to pure black | Kept from Dark 2026 |
