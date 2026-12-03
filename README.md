@@ -6,7 +6,7 @@
 
 A Dark 2026 color theme for Visual Studio Code. It sets 33 workbench backgrounds to pure black (`#000000`) and keeps Dark 2026’s syntax colors and highlights for selections, search matches, and diffs.
 
-[🖼️ Workbench preview](#see-the-theme-in-use) · [🎨 Compare both themes](#try-both-themes-in-the-same-window)
+[🖼️ Preview](#see-the-theme-in-use) · [🎨 Compare](#try-both-themes-in-the-same-window)
 
 [⬇️ VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=HuaHua-Technophile.pureblackoled-dark2026-defaulttheme) · [VSIX 1.0.0](https://github.com/HuaHua-Technophile/PureBlackOLED-Dark2026-DefaultTheme/releases/download/v1.0.0/pureblackoled-dark2026-defaulttheme-1.0.0.vsix) · [Project site](https://huahua-technophile.github.io/PureBlackOLED-Dark2026-DefaultTheme/)
 
