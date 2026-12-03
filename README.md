@@ -1,100 +1,83 @@
-# PureBlackOLED - Dark 2026 Default Theme
+<p align="center">
+  <a href="https://huahua-technophile.github.io/PureBlackOLED-Dark2026-DefaultTheme/"><img src="docs/showcase/banner.jpg" alt="PureBlackOLED, a pure-black workbench theme based on VS Code Dark 2026" width="1200"></a>
+</p>
 
-![PureBlackOLED icon](assets/icon.png)
+# PureBlackOLED for VS Code
 
-An OLED-focused Visual Studio Code color theme that changes reviewed static
-workbench surfaces to pure black (`#000000`) while preserving the official
-Dark 2026 syntax, semantic highlighting, foregrounds, borders, accents, and
-functional state colors.
+A Dark 2026 color theme for Visual Studio Code. It sets 33 workbench backgrounds to pure black (`#000000`) and keeps Dark 2026’s syntax colors and highlights for selections, search matches, and diffs.
 
-This is an independent community extension. It is not produced, endorsed, or
-supported by Microsoft.
+[Marketplace](https://marketplace.visualstudio.com/items?itemName=HuaHua-Technophile.pureblackoled-dark2026-defaulttheme) · [Project site](https://huahua-technophile.github.io/PureBlackOLED-Dark2026-DefaultTheme/) · [Download VSIX 1.0.0](https://github.com/HuaHua-Technophile/PureBlackOLED-Dark2026-DefaultTheme/releases/download/v1.0.0/pureblackoled-dark2026-defaulttheme-1.0.0.vsix)
+
+## See the theme in use
+
+[![The Visual Studio Code workbench with a pure-black editor, Explorer, and terminal and colored TypeScript syntax](docs/showcase/workbench.png)](reports/screenshots/workbench.png)
+
+This detail comes from the project’s VS Code test workspace, captured with PureBlackOLED active. Click it for the original, including the full editor and terminal.
+
+<details>
+<summary>See the diff editor and quick input</summary>
+
+[![Git diff fixture showing red removals and green additions against the black editor surface](docs/showcase/diff.png)](reports/screenshots/diff.png)
+
+The diff view retains distinct backgrounds for removals and additions.
+
+[![Quick input on black with its selected row still highlighted blue](docs/showcase/quick-input.png)](reports/screenshots/quick-input.png)
+
+Quick input keeps the selection highlight so it is still easy to see which result will open.
+
+</details>
 
 ## What changes
 
-Only reviewed static base surfaces are overridden:
+| Area | Set to pure black | Kept from Dark 2026 |
+| --- | --- | --- |
+| Editor | Canvas, gutter, sticky scroll, and widget base surfaces | Syntax and semantic token colors, current line, diagnostics, selections, and search matches |
+| Navigation | Side bars, tab backgrounds, breadcrumbs, and activity bar | Text, icons, borders, focus indicators, and the active tab's top border |
+| Panels and popups | Terminal, panel, menus, quick input, and notification base backgrounds | Hover and selected items, buttons, badges, Git indicators, and diff colors |
 
-- Editor canvas, gutter, and sticky-scroll surface
-- Activity bar, primary and auxiliary side bars, and section headers
-- Panel, integrated terminal, status bar, and title bar
-- Editor tab strip, tab surfaces, and breadcrumb strip
-- Command palette, menus, notifications, and editor popup base surfaces
-- Peek view, agent surfaces, and the Dark 2026 generic surface token
-
-Every override is listed in
-[`config/background-overrides.json`](config/background-overrides.json) and in
-the generated machine-readable
-[`reports/theme-diff-audit.json`](reports/theme-diff-audit.json).
-
-## What stays official
-
-The extension does not redesign syntax highlighting. It keeps the pinned
-official values for:
-
-- TextMate token rules
-- Semantic token rules and `semanticHighlighting`
-- Foreground text and icon colors
-- Borders and focus indicators
-- Selection, hover, current-line, search, and match backgrounds
-- Diff, diagnostic, warning, error, Git, badge, and button state colors
-
-These invariants are enforced by `pnpm audit`. Packaging fails when an
-unreviewed color differs from the pinned official theme chain.
-
-## Official baseline
-
-| Field | Value |
-| --- | --- |
-| VS Code release | `1.132.0` |
-| Source commit | `df53daabb18cd157bdb08c7f01c34df936cf12f4` |
-| Built-in extension | `vscode.theme-defaults` `10.0.0` |
-| Theme label and ID | `Dark 2026` |
-| Entry source | `extensions/theme-defaults/themes/2026-dark.json` |
-| Include chain | `2026-dark.json -> dark_modern.json -> dark_plus.json -> dark_vs.json` |
-
-VS Code does not provide a supported way for one theme extension to inherit a
-built-in theme dynamically by theme ID. This project therefore vendors the
-four official theme files from one immutable commit, verifies their SHA-256
-hashes, and includes them locally. The installed extension performs no network
-requests and has no runtime code.
+The [background allowlist](config/background-overrides.json) documents each changed color. The [resolved-theme audit](reports/theme-diff-audit.json) recorded 33 approved overrides and no unexpected differences.
 
 ## Install
 
-From a verified VSIX:
+Use **VS Code 1.130.0 or a later 1.x release**. Version 1.132.0 in the audit identifies the VS Code source used as the color baseline.
 
-```powershell
-code --install-extension .\dist\pureblackoled-dark2026-defaulttheme-1.0.0.vsix
-```
+1. Open [PureBlackOLED in the Marketplace](https://marketplace.visualstudio.com/items?itemName=HuaHua-Technophile.pureblackoled-dark2026-defaulttheme) and choose **Install**. From a terminal with the VS Code CLI, you can use:
 
-Then select **Pure Black OLED - Dark 2026** from **Preferences: Color Theme**.
+   ~~~sh
+   code --install-extension HuaHua-Technophile.pureblackoled-dark2026-defaulttheme
+   ~~~
 
-The Marketplace installation link will be added after the first public
-Marketplace release.
+2. Open **Preferences: Color Theme** and select **Pure Black OLED - Dark 2026**.
 
-## Develop and verify
+To install from a file, download the [v1.0.0 VSIX](https://github.com/HuaHua-Technophile/PureBlackOLED-Dark2026-DefaultTheme/releases/download/v1.0.0/pureblackoled-dark2026-defaulttheme-1.0.0.vsix) and open **Extensions: Install from VSIX…**. The [release notes](https://github.com/HuaHua-Technophile/PureBlackOLED-Dark2026-DefaultTheme/releases/tag/v1.0.0) include the package's SHA-256 checksum.
 
-Requirements: Node.js 20 or newer, pnpm, and Visual Studio Code.
+If a background is still gray, check the active theme and look for `workbench.colorCustomizations` in your User and Workspace settings. A custom color there can override the theme.
 
-```powershell
-pnpm install
+## How it stays close to Dark 2026
+
+The theme is a small overlay over the [Dark 2026 source](https://github.com/microsoft/vscode/blob/df53daabb18cd157bdb08c7f01c34df936cf12f4/extensions/theme-defaults/themes/2026-dark.json) from VS Code **1.132.0**, built-in extension `vscode.theme-defaults` **10.0.0**. It includes the four upstream theme files locally and pins their commit and SHA-256 hashes in [the baseline configuration](config/upstream.json).
+
+The audit resolves both theme chains before comparing them. It checks that only allowlisted backgrounds changed and that TextMate rules, semantic token rules, and the semantic highlighting setting match the baseline. The installed extension contains theme files and assets, with no runtime code or network requests.
+
+## Build and verify
+
+CI uses **Node.js 24** and **pnpm 11.18.0**. From the repository root:
+
+~~~sh
+pnpm install --frozen-lockfile
 pnpm run sync:check
 pnpm run validate
+~~~
+
+To package and inspect a VSIX:
+
+~~~sh
 pnpm run vsix
 node scripts/inspect-vsix.mjs dist/pureblackoled-dark2026-defaulttheme-1.0.0.vsix
-```
+~~~
 
-Open `test/visual.code-workspace` to inspect the representative JavaScript,
-TypeScript, Python, HTML, CSS, JSON, Markdown, and Diff fixtures.
-
-## Maintenance
-
-Upstream synchronization is explicit, reviewable, and release-time only. See
-[`MAINTENANCE.md`](MAINTENANCE.md) before changing the pinned VS Code version or
-the background allowlist.
+Open [the visual test workspace](test/visual.code-workspace) to compare language fixtures and the diff editor. See the [maintenance guide](MAINTENANCE.md) for the baseline update procedure.
 
 ## License and attribution
 
-Project-authored files are released under the MIT License. Vendored theme files
-come from the Microsoft VS Code (Code - OSS) repository under the MIT License.
-See [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) and
-[`licenses/vscode-MIT.txt`](licenses/vscode-MIT.txt).
+PureBlackOLED is an independent community extension. Project-authored files use the [MIT License](LICENSE). The unmodified theme files from Microsoft VS Code (Code - OSS) are also MIT-licensed. See the [third-party notices](THIRD_PARTY_NOTICES.md) and [upstream license](licenses/vscode-MIT.txt).
