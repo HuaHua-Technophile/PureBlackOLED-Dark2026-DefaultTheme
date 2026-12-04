@@ -1,25 +1,26 @@
 <a name="pureblackoled-for-vs-code"></a>
+<a name="-pureblackoled-for-vs-code"></a>
 
-# 🌑 PureBlackOLED for VS Code
+# 🌑 OLED Black
 
 <p align="center">
   <a href="https://huahua-technophile.github.io/PureBlackOLED-Dark2026-DefaultTheme/"><img src="docs/showcase/banner.jpg" alt="PureBlackOLED, a pure-black workbench theme based on VS Code Dark 2026" width="1200"></a>
 </p>
 
-A Dark 2026 color theme for Visual Studio Code. It sets 33 workbench backgrounds to pure black (`#000000`) and keeps Dark 2026’s syntax colors and highlights for selections, search matches, and diffs.
+**PureBlackOLED** brings true black to VS Code while keeping Dark 2026’s syntax, search, and diff colors.
 
 <p align="center">
-  <a href="https://marketplace.visualstudio.com/items?itemName=HuaHua-Technophile.pureblackoled-dark2026-defaulttheme"><strong>VS Code Marketplace</strong></a> · <a href="https://github.com/HuaHua-Technophile/PureBlackOLED-Dark2026-DefaultTheme/releases/download/v1.0.0/pureblackoled-dark2026-defaulttheme-1.0.0.vsix">VSIX 1.0.0</a><br>
+  <a href="https://marketplace.visualstudio.com/items?itemName=HuaHua-Technophile.pureblackoled-dark2026-defaulttheme"><strong>Marketplace</strong></a> · <a href="https://github.com/HuaHua-Technophile/PureBlackOLED-Dark2026-DefaultTheme/releases/download/v1.0.0/pureblackoled-dark2026-defaulttheme-1.0.0.vsix">VSIX</a><br>
   <a href="#see-the-theme-in-use">Screenshots</a> · <a href="#try-both-themes-in-the-same-window">Compare</a> · <a href="https://huahua-technophile.github.io/PureBlackOLED-Dark2026-DefaultTheme/">Project site</a>
 </p>
-
-**See the difference with one file open.** The screenshots below show a real VS Code test workspace. The editor, Explorer, and terminal are the darkest surfaces. The close-ups below show how red, green, and blue highlights still show through.
 
 <a name="see-the-theme-in-use"></a>
 
 ## 🖼️ See the theme in use
 
 [![The Visual Studio Code workbench with a pure-black editor, Explorer, and terminal and colored TypeScript syntax](docs/showcase/workbench.png)](reports/screenshots/workbench.png)
+
+The theme sets 33 workbench backgrounds to pure black (`#000000`). **See the difference with one file open.** The screenshots below show a real VS Code test workspace. The editor, Explorer, and terminal are the darkest surfaces. The close-ups below show how red, green, and blue highlights still show through.
 
 This detail comes from the project’s VS Code test workspace, captured with PureBlackOLED active. Click it for the original, including the full editor and terminal.
 
