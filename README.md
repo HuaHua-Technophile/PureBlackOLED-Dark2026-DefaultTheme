@@ -1,4 +1,6 @@
-# PureBlackOLED for VS Code
+<a name="pureblackoled-for-vs-code"></a>
+
+# 🌑 PureBlackOLED for VS Code
 
 <p align="center">
   <a href="https://huahua-technophile.github.io/PureBlackOLED-Dark2026-DefaultTheme/"><img src="docs/showcase/banner.jpg" alt="PureBlackOLED, a pure-black workbench theme based on VS Code Dark 2026" width="1200"></a>
@@ -6,32 +8,28 @@
 
 A Dark 2026 color theme for Visual Studio Code. It sets 33 workbench backgrounds to pure black (`#000000`) and keeps Dark 2026’s syntax colors and highlights for selections, search matches, and diffs.
 
-[🖼️ Preview](#see-the-theme-in-use) · [🎨 Compare](#try-both-themes-in-the-same-window)
+<p align="center">
+  <a href="https://marketplace.visualstudio.com/items?itemName=HuaHua-Technophile.pureblackoled-dark2026-defaulttheme"><strong>VS Code Marketplace</strong></a> · <a href="https://github.com/HuaHua-Technophile/PureBlackOLED-Dark2026-DefaultTheme/releases/download/v1.0.0/pureblackoled-dark2026-defaulttheme-1.0.0.vsix">VSIX 1.0.0</a><br>
+  <a href="#see-the-theme-in-use">Screenshots</a> · <a href="#try-both-themes-in-the-same-window">Compare</a> · <a href="https://huahua-technophile.github.io/PureBlackOLED-Dark2026-DefaultTheme/">Project site</a>
+</p>
 
-[⬇️ VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=HuaHua-Technophile.pureblackoled-dark2026-defaulttheme) · [VSIX 1.0.0](https://github.com/HuaHua-Technophile/PureBlackOLED-Dark2026-DefaultTheme/releases/download/v1.0.0/pureblackoled-dark2026-defaulttheme-1.0.0.vsix) · [Project site](https://huahua-technophile.github.io/PureBlackOLED-Dark2026-DefaultTheme/)
+**See the difference with one file open.** The screenshots below show a real VS Code test workspace. The editor, Explorer, and terminal are the darkest surfaces. The close-ups below show how red, green, and blue highlights still show through.
 
-**See the difference with one file open.** The screenshots below show a real VS Code test workspace. The editor, Explorer, and terminal are the darkest surfaces. Open the diff and Quick Input previews to see where red, green, and blue highlights still show through.
+<a name="see-the-theme-in-use"></a>
 
-## See the theme in use
+## 🖼️ See the theme in use
 
 [![The Visual Studio Code workbench with a pure-black editor, Explorer, and terminal and colored TypeScript syntax](docs/showcase/workbench.png)](reports/screenshots/workbench.png)
 
 This detail comes from the project’s VS Code test workspace, captured with PureBlackOLED active. Click it for the original, including the full editor and terminal.
 
-<details>
-<summary>See the diff editor and quick input</summary>
+[![Side-by-side crops from the test workspace. The Git diff retains red removals and green additions. Quick Input retains the blue selected row.](docs/showcase/theme-state-details.jpg)](docs/showcase/theme-state-details.jpg)
 
-[![Git diff fixture showing red removals and green additions against the black editor surface](docs/showcase/diff.png)](reports/screenshots/diff.png)
+In the full screenshots, inspect [the Git diff](reports/screenshots/diff.png) for additions and removals, or [Quick Input](reports/screenshots/quick-input.png) for the blue selected row.
 
-The diff view retains distinct backgrounds for removals and additions.
+<a name="try-both-themes-in-the-same-window"></a>
 
-[![Quick input on black with its selected row still highlighted blue](docs/showcase/quick-input.png)](reports/screenshots/quick-input.png)
-
-Quick input keeps the selection highlight so it is still easy to see which result will open.
-
-</details>
-
-## Try both themes in the same window
+## 🎨 Try both themes in the same window
 
 1. Open [the visual test workspace](test/visual.code-workspace) and a language fixture. Switch between Dark 2026 and PureBlackOLED in **Preferences: Color Theme**, keeping the same file and window layout. Focus on the editor canvas, Explorer, and terminal first.
 2. Select a few symbols, then search for one of them. The syntax and the selection and match highlights should still be distinguishable against the black canvas.
@@ -43,7 +41,9 @@ Quick input keeps the selection highlight so it is still easy to see which resul
 | Exactly which backgrounds change | [Background allowlist](config/background-overrides.json) |
 | The upstream Dark 2026 version used to build this extension | [Pinned baseline](config/upstream.json) |
 
-## What changes
+<a name="what-changes"></a>
+
+## 🎛️ What changes
 
 | Area | Set to pure black | Kept from Dark 2026 |
 | --- | --- | --- |
@@ -53,7 +53,9 @@ Quick input keeps the selection highlight so it is still easy to see which resul
 
 The [background allowlist](config/background-overrides.json) documents each changed color. The [resolved-theme audit](reports/theme-diff-audit.json) recorded 33 approved overrides and no unexpected differences.
 
-## Install
+<a name="install"></a>
+
+## 📦 Install
 
 Use **VS Code 1.130.0 or a later 1.x release**. Version 1.132.0 in the audit identifies the VS Code source used as the color baseline.
 
@@ -69,13 +71,17 @@ To install from a file, download the [v1.0.0 VSIX](https://github.com/HuaHua-Tec
 
 If a background is still gray, check the active theme and look for `workbench.colorCustomizations` in your User and Workspace settings. A custom color there can override the theme.
 
-## How it stays close to Dark 2026
+<a name="how-it-stays-close-to-dark-2026"></a>
+
+## 🧬 How it stays close to Dark 2026
 
 The theme is a small overlay over the [Dark 2026 source](https://github.com/microsoft/vscode/blob/df53daabb18cd157bdb08c7f01c34df936cf12f4/extensions/theme-defaults/themes/2026-dark.json) from VS Code **1.132.0**, built-in extension `vscode.theme-defaults` **10.0.0**. It includes the four upstream theme files locally and pins their commit and SHA-256 hashes in [the baseline configuration](config/upstream.json).
 
 The audit resolves both theme chains before comparing them. It checks that only allowlisted backgrounds changed and that TextMate rules, semantic token rules, and the semantic highlighting setting match the baseline. The installed extension contains theme files and assets, with no runtime code or network requests.
 
-## Build and verify
+<a name="build-and-verify"></a>
+
+## 🧪 Build and verify
 
 CI uses **Node.js 24** and **pnpm 11.18.0**. From the repository root:
 
@@ -94,6 +100,8 @@ node scripts/inspect-vsix.mjs dist/pureblackoled-dark2026-defaulttheme-1.0.0.vsi
 
 Open [the visual test workspace](test/visual.code-workspace) to compare language fixtures and the diff editor. See the [maintenance guide](MAINTENANCE.md) for the baseline update procedure.
 
-## License and attribution
+<a name="license-and-attribution"></a>
+
+## 📜 License and attribution
 
 PureBlackOLED is an independent community extension. Project-authored files use the [MIT License](LICENSE). The unmodified theme files from Microsoft VS Code (Code - OSS) are also MIT-licensed. See the [third-party notices](THIRD_PARTY_NOTICES.md) and [upstream license](licenses/vscode-MIT.txt).
