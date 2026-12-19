@@ -2,8 +2,37 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <meta name="darkreader-lock">
+  <meta name="color-scheme" content="only light">
+  <meta name="theme-color" content="#ffffff">
+  <script>
+    (() => {
+      const key = 'appearance:' + location.pathname.replace(/index[.]html$/, '');
+      const media = matchMedia('(prefers-color-scheme: dark)');
+      let mode;
+      try { mode = localStorage.getItem(key); } catch {}
+      if (!['light', 'dark'].includes(mode)) mode = 'auto';
+      function apply() {
+        const dark = mode === 'auto' ? media.matches : mode === 'dark';
+        document.documentElement.dataset.scheme = dark ? 'dark' : 'light';
+        document.querySelector('meta[name=color-scheme]').content = dark ? 'dark' : 'only light';
+        document.querySelector('meta[name=theme-color]').content = dark ? '#151719' : '#ffffff';
+      }
+      apply();
+      media.addEventListener('change', apply);
+      document.addEventListener('DOMContentLoaded', () => {
+        const select = document.getElementById('appearance');
+        select.value = mode;
+        select.hidden = false;
+        select.addEventListener('change', () => {
+          mode = select.value;
+          try { localStorage.setItem(key, mode); } catch {}
+          apply();
+        });
+      });
+    })();
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#08090b">
   <title>PureBlackOLED · Dark 2026 theme for Visual Studio Code</title>
   <meta name="description" content="A Visual Studio Code color theme with 33 pure-black workbench rules and the pinned Dark 2026 syntax and state colors. See the real captures and install the extension.">
   <link rel="canonical" href="https://huahua-technophile.github.io/PureBlackOLED-Dark2026-DefaultTheme/">
@@ -18,7 +47,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://huahua-technophile.github.io/PureBlackOLED-Dark2026-DefaultTheme/assets/share.jpg">
   <link rel="icon" type="image/png" href="assets/icon.png">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=scheme1">
 </head>
 <body id="top">
   <a class="skip" href="#content">Skip to content</a>
@@ -28,7 +57,8 @@
       <a href="#preview">Screenshots</a>
       <a href="#scope">Color scope</a>
       <a href="#install">Install</a>
-    </nav>
+      <select hidden id="appearance" aria-label="Appearance"><option value="auto">System</option><option value="light">Light</option><option value="dark">Dark</option></select>
+      </nav>
     <a class="mast-source" href="https://github.com/HuaHua-Technophile/PureBlackOLED-Dark2026-DefaultTheme">GitHub <span aria-hidden="true">↗</span></a>
   </header>
   <main id="content" tabindex="-1">
