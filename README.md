@@ -1,11 +1,17 @@
-<a name="pureblackoled-for-vs-code"></a>
-<a name="-pureblackoled-for-vs-code"></a>
-
-# 🌑 OLED Black
-
 <p align="center">
   <a href="https://huahua-technophile.github.io/PureBlackOLED-Dark2026-DefaultTheme/"><img src="docs/showcase/banner.jpg" alt="PureBlackOLED, a pure-black workbench theme based on VS Code Dark 2026" width="1200"></a>
 </p>
+
+<h1 align="center"><a name="pureblackoled-for-vs-code"></a><a name="-pureblackoled-for-vs-code"></a><a name="-oled-black"></a>🌑 OLED Black</h1>
+
+<div align="center">
+  <a href="#guide-4"><img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-6252ac?style=flat-square"></a>
+  <a href="#guide-1"><img alt="OLED Black" src="https://img.shields.io/badge/OLED%20Black-087c90?style=flat-square"></a>
+  <a href="#guide-5"><img alt="Dark 2026" src="https://img.shields.io/badge/Dark%202026-7250bd?style=flat-square"></a>
+</div>
+
+<table>
+<tr><td>
 
 **PureBlackOLED** brings true black to VS Code while keeping Dark 2026’s syntax, search, and diff colors.
 
@@ -14,7 +20,12 @@
   <a href="#see-the-theme-in-use">Screenshots</a> · <a href="#try-both-themes-in-the-same-window">Compare</a> · <a href="https://huahua-technophile.github.io/PureBlackOLED-Dark2026-DefaultTheme/">Project site</a>
 </p>
 
+</td></tr>
+</table>
+
 <a name="see-the-theme-in-use"></a>
+
+<a name="guide-1"></a>
 
 ## 🖼️ See the theme in use
 
@@ -56,6 +67,8 @@ The [background allowlist](config/background-overrides.json) documents each chan
 
 <a name="install"></a>
 
+<a name="guide-4"></a>
+
 ## 📦 Install
 
 Use **VS Code 1.130.0 or a later 1.x release**. Version 1.132.0 in the audit identifies the VS Code source used as the color baseline.
@@ -73,6 +86,8 @@ To install from a file, download the [v1.0.0 VSIX](https://github.com/HuaHua-Tec
 If a background is still gray, check the active theme and look for `workbench.colorCustomizations` in your User and Workspace settings. A custom color there can override the theme.
 
 <a name="how-it-stays-close-to-dark-2026"></a>
+
+<a name="guide-5"></a>
 
 ## 🧬 How it stays close to Dark 2026
 
