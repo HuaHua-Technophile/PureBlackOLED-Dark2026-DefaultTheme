@@ -10,18 +10,16 @@
   <a href="#guide-5"><img alt="Dark 2026" src="https://img.shields.io/badge/Dark%202026-7250bd?style=flat-square"></a>
 </div>
 
-<table>
-<tr><td>
+<div align="center">
 
 **PureBlackOLED** brings true black to VS Code while keeping Dark 2026’s syntax, search, and diff colors.
+
+</div>
 
 <p align="center">
   <a href="https://marketplace.visualstudio.com/items?itemName=HuaHua-Technophile.pureblackoled-dark2026-defaulttheme"><strong>Marketplace</strong></a> · <a href="https://github.com/HuaHua-Technophile/PureBlackOLED-Dark2026-DefaultTheme/releases/download/v1.0.0/pureblackoled-dark2026-defaulttheme-1.0.0.vsix">VSIX</a><br>
   <a href="#see-the-theme-in-use">Screenshots</a> · <a href="#try-both-themes-in-the-same-window">Compare</a> · <a href="https://huahua-technophile.github.io/PureBlackOLED-Dark2026-DefaultTheme/">Project site</a>
 </p>
-
-</td></tr>
-</table>
 
 <a name="see-the-theme-in-use"></a>
 
@@ -29,15 +27,31 @@
 
 ## 🖼️ See the theme in use
 
-[![The Visual Studio Code workbench with a pure-black editor, Explorer, and terminal and colored TypeScript syntax](docs/showcase/workbench.png)](reports/screenshots/workbench.png)
+<div align="center">
 
-The theme sets 33 workbench backgrounds to pure black (`#000000`). **See the difference with one file open.** The screenshots below show a real VS Code test workspace. The editor, Explorer, and terminal are the darkest surfaces. The close-ups below show how red, green, and blue highlights still show through.
+[![The Visual Studio Code workbench with a pure-black editor, Explorer, and terminal and colored TypeScript syntax](https://cdn.jsdelivr.net/gh/HuaHua-Technophile/PureBlackOLED-Dark2026-DefaultTheme@main/docs/showcase/workbench.png)](https://cdn.jsdelivr.net/gh/HuaHua-Technophile/PureBlackOLED-Dark2026-DefaultTheme@main/reports/screenshots/workbench.png)
+
+</div>
+
+<div align="center">
 
 This detail comes from the project’s VS Code test workspace, captured with PureBlackOLED active. Click it for the original, including the full editor and terminal.
 
-[![Side-by-side crops from the test workspace. The Git diff retains red removals and green additions. Quick Input retains the blue selected row.](docs/showcase/theme-state-details.jpg)](docs/showcase/theme-state-details.jpg)
+</div>
 
-In the full screenshots, inspect [the Git diff](reports/screenshots/diff.png) for additions and removals, or [Quick Input](reports/screenshots/quick-input.png) for the blue selected row.
+The theme sets 33 workbench backgrounds to pure black (`#000000`). **See the difference with one file open.** The screenshots below show a real VS Code test workspace. The editor, Explorer, and terminal are the darkest surfaces. The close-ups below show how red, green, and blue highlights still show through.
+
+<div align="center">
+
+[![Side-by-side crops from the test workspace. The Git diff retains red removals and green additions. Quick Input retains the blue selected row.](https://cdn.jsdelivr.net/gh/HuaHua-Technophile/PureBlackOLED-Dark2026-DefaultTheme@main/docs/showcase/theme-state-details.jpg)](https://cdn.jsdelivr.net/gh/HuaHua-Technophile/PureBlackOLED-Dark2026-DefaultTheme@main/docs/showcase/theme-state-details.jpg)
+
+</div>
+
+<div align="center">
+
+In the full screenshots, inspect [the Git diff](https://cdn.jsdelivr.net/gh/HuaHua-Technophile/PureBlackOLED-Dark2026-DefaultTheme@main/reports/screenshots/diff.png) for additions and removals, or [Quick Input](https://cdn.jsdelivr.net/gh/HuaHua-Technophile/PureBlackOLED-Dark2026-DefaultTheme@main/reports/screenshots/quick-input.png) for the blue selected row.
+
+</div>
 
 <a name="try-both-themes-in-the-same-window"></a>
 
