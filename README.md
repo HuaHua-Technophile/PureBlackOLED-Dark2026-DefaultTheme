@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://huahua-technophile.github.io/PureBlackOLED-Dark2026-DefaultTheme/"><img src="docs/showcase/banner.jpg" alt="PureBlackOLED, a pure-black workbench theme based on VS Code Dark 2026" width="1200"></a>
+  <a href="https://huahua-technophile.github.io/PureBlackOLED-Dark2026-DefaultTheme/"><img src="https://cdn.jsdelivr.net/gh/HuaHua-Technophile/PureBlackOLED-Dark2026-DefaultTheme@main/docs/showcase/banner.jpg" alt="PureBlackOLED, a pure-black workbench theme based on VS Code Dark 2026" width="1200"></a>
 </p>
 
 <h1 align="center"><a name="pureblackoled-for-vs-code"></a><a name="-pureblackoled-for-vs-code"></a><a name="-oled-black"></a>🌑 OLED Black</h1>
