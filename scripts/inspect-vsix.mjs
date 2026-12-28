@@ -3,19 +3,17 @@ import path from "node:path";
 import process from "node:process";
 import { createHash } from "node:crypto";
 import AdmZip from "adm-zip";
+import { root, scanContent } from "./lib/files.mjs";
+import manifest from "../package.json" with { type: "json" };
 
-const root = path.resolve(import.meta.dirname, "..");
-const vsixArgument = process.argv[2];
-if (!vsixArgument) {
-  throw new Error("Usage: node scripts/inspect-vsix.mjs <path-to-vsix>");
-}
-
-const vsixPath = path.resolve(root, vsixArgument);
+const vsixPath = path.resolve(root, process.argv[2] ?? `dist/${manifest.name}-${manifest.version}.vsix`);
 const zip = new AdmZip(vsixPath);
 const entries = zip.getEntries().filter((entry) => !entry.isDirectory);
-const names = entries.map((entry) => entry.entryName).sort();
+const names = entries.map((entry) => entry.entryName);
 const errors = [];
 const required = [
+  "extension.vsixmanifest",
+  "[Content_Types].xml",
   "extension/package.json",
   "extension/readme.md",
   "extension/changelog.md",
@@ -29,20 +27,7 @@ const required = [
   "extension/themes/upstream/dark_vs.json",
   "extension/licenses/vscode-MIT.txt",
 ];
-const forbiddenFragments = [
-  "/.git/",
-  "/.github/",
-  "/.vscode/",
-  "/config/",
-  "/dist/",
-  "/node_modules/",
-  "/reports/",
-  "/scripts/",
-  "/test/",
-  "pnpm-lock.yaml",
-  ".env",
-];
-
+if (new Set(names).size !== names.length) errors.push("Duplicate archive entries.");
 for (const expected of required) {
   if (!names.includes(expected)) {
     errors.push(`Missing packaged file: ${expected}`);
@@ -50,36 +35,18 @@ for (const expected of required) {
 }
 
 for (const name of names) {
-  if (forbiddenFragments.some((fragment) => name.includes(fragment))) {
-    errors.push(`Forbidden packaged file: ${name}`);
+  if (!required.includes(name)) {
+    errors.push(`Unexpected packaged file: ${name}`);
   }
 }
 
-function machinePathPattern(parts) {
-  const escaped = parts.map((part) => part.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
-  return new RegExp(escaped.join("[\\\\/]+"), "i");
+const packaged = JSON.parse(zip.readAsText("extension/package.json") || "{}");
+for (const key of ["name", "publisher", "version"]) {
+  if (packaged[key] !== manifest[key]) errors.push(`Package mismatch: ${key}`);
 }
-
-const suspiciousPatterns = [
-  /-----BEGIN [A-Z ]*PRIVATE KEY-----/,
-  /\bgithub_pat_[A-Za-z0-9_]+\b/,
-  /\bgh[oprsu]_[A-Za-z0-9]{20,}\b/,
-  /\bsk-[A-Za-z0-9_-]{20,}\b/,
-  machinePathPattern(["C:", "Users", "HuaHua"]),
-  machinePathPattern(["E:", "B", "PureBlackOLED-Dark2026-DefaultTheme"]),
-];
 
 for (const entry of entries) {
-  const bytes = entry.getData();
-  if (bytes.includes(0)) {
-    continue;
-  }
-  const text = bytes.toString("utf8");
-  for (const pattern of suspiciousPatterns) {
-    if (pattern.test(text)) {
-      errors.push(`Suspicious content matched ${pattern} in ${entry.entryName}`);
-    }
-  }
+  scanContent(entry.getData(), entry.entryName, errors);
 }
 
 const report = {

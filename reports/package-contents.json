@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-08-07T07:25:37.556Z",
+  "generatedAt": "2026-12-28T12:12:20.890Z",
   "result": "pass",
-  "vsix": "dist/pureblackoled-dark2026-defaulttheme-1.0.0.vsix",
-  "sha256": "fd1b6d55554f4228ad0718f6892ff70c382ffbf7aeaf01626587605762c756f1",
+  "vsix": "dist/pureblackoled-dark2026-defaulttheme-1.0.1.vsix",
+  "sha256": "a0bbe4a98712ae475dbcde601f636317cf31e5a5c8ac92950c47a195b24b29a2",
   "fileCount": 14,
-  "compressedBytes": 16301,
+  "compressedBytes": 17601,
   "files": [
     {
       "path": "extension.vsixmanifest",
       "uncompressedBytes": 3255,
-      "compressedBytes": 919
+      "compressedBytes": 922
     },
     {
       "path": "[Content_Types].xml",
@@ -24,13 +24,13 @@
     },
     {
       "path": "extension/readme.md",
-      "uncompressedBytes": 4069,
-      "compressedBytes": 1821
+      "uncompressedBytes": 9037,
+      "compressedBytes": 3023
     },
     {
       "path": "extension/package.json",
-      "uncompressedBytes": 2393,
-      "compressedBytes": 872
+      "uncompressedBytes": 2380,
+      "compressedBytes": 878
     },
     {
       "path": "extension/LICENSE.txt",
@@ -39,8 +39,8 @@
     },
     {
       "path": "extension/changelog.md",
-      "uncompressedBytes": 666,
-      "compressedBytes": 420
+      "uncompressedBytes": 841,
+      "compressedBytes": 509
     },
     {
       "path": "extension/themes/pure-black-oled-dark-2026-color-theme.json",

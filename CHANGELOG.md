@@ -2,6 +2,11 @@
 
 All notable changes to this extension are documented here.
 
+## 1.0.1 - 2026-12-28
+
+- Share source and VSIX checks and verify package identity during the build.
+- Remove duplicate CI steps. Theme colors and highlighting are unchanged.
+
 ## 1.0.0 - 2026-08-07
 
 - Added the Pure Black OLED - Dark 2026 color theme.

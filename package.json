@@ -2,7 +2,7 @@
   "name": "pureblackoled-dark2026-defaulttheme",
   "displayName": "PureBlackOLED - Dark 2026 Default Theme",
   "description": "OLED pure-black workbench surfaces with the official Dark 2026 syntax and semantic highlighting preserved.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "packageManager": "pnpm@11.18.0",
   "publisher": "HuaHua-Technophile",
   "license": "MIT",
@@ -65,7 +65,7 @@
     "validate": "pnpm run validate:json && pnpm run audit && pnpm run validate:package",
     "validate:visual": "node scripts/visual-audit.mjs --port 9336",
     "prepare:vsix": "node scripts/prepare-dist.mjs",
-    "vsix": "pnpm run build:icon && pnpm run validate && pnpm run prepare:vsix && pnpm dlx @vscode/vsce@3.9.2 package --no-dependencies --out dist/pureblackoled-dark2026-defaulttheme-1.0.0.vsix"
+    "vsix": "pnpm run build:icon && pnpm run validate && pnpm run prepare:vsix && pnpm dlx @vscode/vsce@3.9.2 package --no-dependencies --out dist/ && node scripts/inspect-vsix.mjs"
   },
   "devDependencies": {
     "adm-zip": "^0.5.16",

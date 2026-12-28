@@ -1,8 +1,8 @@
 import fs from "node:fs";
 import path from "node:path";
 import { readJsonc } from "./lib/theme.mjs";
+import { projectFiles, root, scanContent } from "./lib/files.mjs";
 
-const root = path.resolve(import.meta.dirname, "..");
 const manifest = JSON.parse(fs.readFileSync(path.join(root, "package.json"), "utf8"));
 const policy = JSON.parse(
   fs.readFileSync(path.join(root, "config", "background-overrides.json"), "utf8"),
@@ -78,53 +78,15 @@ if (!contribution || manifest.contributes.themes.length !== 1) {
   }
 }
 
-const ignoredDirectories = new Set([".git", ".vscode-test", "dist", "node_modules"]);
-function machinePathPattern(parts) {
-  const escaped = parts.map((part) => part.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
-  return new RegExp(escaped.join("[\\\\/]+"), "i");
-}
-
-const secretPatterns = [
-  /-----BEGIN [A-Z ]*PRIVATE KEY-----/,
-  /\bgithub_pat_[A-Za-z0-9_]+\b/,
-  /\bgh[oprsu]_[A-Za-z0-9]{20,}\b/,
-  /\bsk-[A-Za-z0-9_-]{20,}\b/,
-  machinePathPattern(["C:", "Users", "HuaHua"]),
-  machinePathPattern(["E:", "B", "PureBlackOLED-Dark2026-DefaultTheme"]),
-];
 const forbiddenNames = [/^\.env(?:\.|$)/i, /npm-debug\.log/i, /pnpm-debug\.log/i];
 
-function scan(directory) {
-  for (const entry of fs.readdirSync(directory, { withFileTypes: true })) {
-    if (ignoredDirectories.has(entry.name)) {
-      continue;
-    }
-
-    const fullPath = path.join(directory, entry.name);
-    const relativePath = path.relative(root, fullPath).replaceAll("\\", "/");
-    if (entry.isDirectory()) {
-      scan(fullPath);
-      continue;
-    }
-
-    if (forbiddenNames.some((pattern) => pattern.test(entry.name))) {
-      errors.push(`Forbidden file: ${relativePath}`);
-    }
-
-    const bytes = fs.readFileSync(fullPath);
-    if (bytes.includes(0)) {
-      continue;
-    }
-    const text = bytes.toString("utf8");
-    for (const pattern of secretPatterns) {
-      if (pattern.test(text)) {
-        errors.push(`Sensitive or machine-specific content matched ${pattern} in ${relativePath}`);
-      }
-    }
+for (const file of projectFiles()) {
+  const name = path.relative(root, file).replaceAll("\\", "/");
+  if (forbiddenNames.some((pattern) => pattern.test(path.basename(file)))) {
+    errors.push(`Forbidden file: ${name}`);
   }
+  scanContent(fs.readFileSync(file), name, errors);
 }
-
-scan(root);
 
 if (errors.length > 0) {
   for (const error of errors) {

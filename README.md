@@ -17,7 +17,7 @@
 </div>
 
 <p align="center">
-  <a href="https://marketplace.visualstudio.com/items?itemName=HuaHua-Technophile.pureblackoled-dark2026-defaulttheme"><strong>Marketplace</strong></a> · <a href="https://github.com/HuaHua-Technophile/PureBlackOLED-Dark2026-DefaultTheme/releases/download/v1.0.0/pureblackoled-dark2026-defaulttheme-1.0.0.vsix">VSIX</a><br>
+  <a href="https://marketplace.visualstudio.com/items?itemName=HuaHua-Technophile.pureblackoled-dark2026-defaulttheme"><strong>Marketplace</strong></a> · <a href="https://github.com/HuaHua-Technophile/PureBlackOLED-Dark2026-DefaultTheme/releases/download/v1.0.1/pureblackoled-dark2026-defaulttheme-1.0.1.vsix">VSIX</a><br>
   <a href="#see-the-theme-in-use">Screenshots</a> · <a href="#try-both-themes-in-the-same-window">Compare</a> · <a href="https://huahua-technophile.github.io/PureBlackOLED-Dark2026-DefaultTheme/">Project site</a>
 </p>
 
@@ -95,7 +95,7 @@ Use **VS Code 1.130.0 or a later 1.x release**. Version 1.132.0 in the audit ide
 
 2. Open **Preferences: Color Theme** and select **Pure Black OLED - Dark 2026**.
 
-To install from a file, download the [v1.0.0 VSIX](https://github.com/HuaHua-Technophile/PureBlackOLED-Dark2026-DefaultTheme/releases/download/v1.0.0/pureblackoled-dark2026-defaulttheme-1.0.0.vsix) and open **Extensions: Install from VSIX…**. The [release notes](https://github.com/HuaHua-Technophile/PureBlackOLED-Dark2026-DefaultTheme/releases/tag/v1.0.0) include the package's SHA-256 checksum.
+To install from a file, download the [v1.0.1 VSIX](https://github.com/HuaHua-Technophile/PureBlackOLED-Dark2026-DefaultTheme/releases/download/v1.0.1/pureblackoled-dark2026-defaulttheme-1.0.1.vsix) and open **Extensions: Install from VSIX…**. The [release notes](https://github.com/HuaHua-Technophile/PureBlackOLED-Dark2026-DefaultTheme/releases/tag/v1.0.1) include the package's SHA-256 checksum.
 
 If a background is still gray, check the active theme and look for `workbench.colorCustomizations` in your User and Workspace settings. A custom color there can override the theme.
 
@@ -125,7 +125,6 @@ To package and inspect a VSIX:
 
 ~~~sh
 pnpm run vsix
-node scripts/inspect-vsix.mjs dist/pureblackoled-dark2026-defaulttheme-1.0.0.vsix
 ~~~
 
 Open [the visual test workspace](test/visual.code-workspace) to compare language fixtures and the diff editor. See the [maintenance guide](MAINTENANCE.md) for the baseline update procedure.

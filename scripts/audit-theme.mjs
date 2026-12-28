@@ -2,7 +2,7 @@ import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import process from "node:process";
-import { loadTheme, readJsonc } from "./lib/theme.mjs";
+import { loadTheme } from "./lib/theme.mjs";
 
 const root = path.resolve(import.meta.dirname, "..");
 const overlayPath = path.join(
@@ -17,7 +17,6 @@ const policy = JSON.parse(
 const upstreamConfig = JSON.parse(
   fs.readFileSync(path.join(root, "config", "upstream.json"), "utf8"),
 );
-const overlaySource = readJsonc(overlayPath);
 const upstream = loadTheme(upstreamPath);
 const oled = loadTheme(overlayPath);
 const allowlist = new Map(policy.rules.map((rule) => [rule.id, rule]));
@@ -64,7 +63,7 @@ for (const id of allColorIds) {
 }
 
 for (const [id] of allowlist) {
-  if (overlaySource.colors?.[id] !== policy.color) {
+  if (oled.own.colors?.[id] !== policy.color) {
     unexpectedDifferences.push({
       id,
       issue: `Allowlisted rule is missing from the overlay or is not ${policy.color}.`,
@@ -72,7 +71,7 @@ for (const [id] of allowlist) {
   }
 }
 
-for (const id of Object.keys(overlaySource.colors ?? {})) {
+for (const id of Object.keys(oled.own.colors ?? {})) {
   if (!allowlist.has(id)) {
     unexpectedDifferences.push({ id, issue: "Overlay rule is not allowlisted." });
   }
@@ -95,10 +94,10 @@ if (!semanticTokenColorsIdentical) {
 if (!semanticHighlightingIdentical) {
   unexpectedDifferences.push({ issue: "semanticHighlighting differs." });
 }
-if (Object.hasOwn(overlaySource, "tokenColors")) {
+if (Object.hasOwn(oled.own, "tokenColors")) {
   unexpectedDifferences.push({ issue: "Overlay must not define tokenColors." });
 }
-if (Object.hasOwn(overlaySource, "semanticTokenColors")) {
+if (Object.hasOwn(oled.own, "semanticTokenColors")) {
   unexpectedDifferences.push({ issue: "Overlay must not define semanticTokenColors." });
 }
 
